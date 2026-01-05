@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>訂單完成｜OPPA HOUSE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Noto+Serif+TC&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="logo">
+    <h1>OPPA HOUSE</h1>
+    <span>歐巴好食</span>
+  </div>
+
+  <nav class="main-nav">
+    <a href="index.html">首頁</a>
+    <a href="menu.html">菜單</a>
+    <a href="about.html">關於</a>
+    <a href="contact.html">聯絡我們</a>
+    <a href="cart.html" class="cart-link">
+      購物車 (<span id="cart-count">0</span>)
+    </a>
+  </nav>
+</header>
+
+
+<section class="menu-title">
+  <h2>Order Complete</h2>
+  <p>感謝您的訂購</p>
+</section>
+
+<section class="cart-section">
+  <div class="cart-container">
+    <p id="order-email"></p>
+    <ul id="order-items"></ul>
+    <p class="total">總金額：<span id="order-total"></span></p>
+
+    <a href="index.html" class="btn-primary">回首頁</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© OPPA HOUSE 歐巴好食</p>
+</footer>
+
+<script src="js/success.js"></script>
+</body>
+</html>

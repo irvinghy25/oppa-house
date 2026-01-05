@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>購物車｜OPPA HOUSE 歐巴好食</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="logo">
+    <h1>OPPA HOUSE</h1>
+    <span>歐巴好食</span>
+  </div>
+
+  <nav class="main-nav">
+    <a href="index.html">首頁</a>
+    <a href="menu.html">菜單</a>
+    <a href="about.html">關於</a>
+    <a href="contact.html">聯絡我們</a>
+    <a href="cart.html" class="cart-link">
+      購物車 (<span id="cart-count">0</span>)
+    </a>
+  </nav>
+</header>
+
+
+<section class="menu-title">
+  <h2>Cart</h2>
+  <p>您的點餐內容</p>
+</section>
+
+<section class="cart-section">
+  <div class="cart-container">
+
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>餐點</th>
+          <th>數量</th>
+          <th>小計</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="cart-items">
+        <!-- JS 動態產生 -->
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+  <p>總金額：<span id="total-price">0</span></p>
+
+  <div class="checkout-form">
+    <input type="email" id="email" placeholder="請輸入 Email 以接收訂單" required>
+    <button class="checkout-btn" id="submit-order">送出訂單</button>
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© OPPA HOUSE 歐巴好食</p>
+  <span>Fine Casual Dining</span>
+</footer>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<!-- Cart JS -->
+<script src="js/cart.js"></script>
+</body>
+</html>
